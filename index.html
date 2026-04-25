@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Hardware Store</title>
+
+  <!-- ✅ FAVICON CORRECTO -->
+  <link rel="icon" href="./img/icono.ico?v=1" type="image/x-icon">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+  <h1>Hardware Store</h1>
+
+  <!-- BUSCADOR -->
+  <input type="text" placeholder="Buscar producto...">
+
+  <!-- CARRITO -->
+  <div id="btnCarrito" class="carrito-icono">
+    🛒 <span id="contador">0</span>
+  </div>
+</header>
+
+<main>
+  <!-- CATEGORÍAS -->
+  <section id="categorias" class="categorias"></section>
+
+  <!-- PRODUCTOS -->
+  <section id="productos" class="productos"></section>
+</main>
+
+<!-- 🛒 PANEL CARRITO -->
+<aside id="carrito" class="carrito">
+  <h2>Carrito</h2>
+  <ul id="lista-carrito"></ul>
+  <p id="total"></p>
+  <button id="cerrarCarrito">Cerrar</button>
+</aside>
+
+<!-- JS -->
+<script src="app.js"></script>
+
+</body>
+</html>
